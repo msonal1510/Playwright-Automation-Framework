@@ -1,0 +1,22 @@
+{
+  "name": "ebanking-playwright-pom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-Banking login UI automation using Playwright, TypeScript and Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
